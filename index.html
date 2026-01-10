@@ -14,7 +14,7 @@
         <form action="" method="get">
             
             <!-- DADOS PESSOAIS -->
-            <fieldset>
+            <!-- <fieldset>
                 <legend>Dados Pessoais</legend>
                 <label for="userName">Nome</label>
                 <input type="text" name="userName" required>
@@ -34,10 +34,20 @@
                 <label for="userImage">Upload de Imagem</label>
                 <input type="file" accept="image/*" name="userImage">
                 <br>
+            </fieldset> -->
+        
+            <!-- PERFIL -->
+            <fieldset>
+                <legend>Perfil</legend>
+                <p>Gênero:</p>
+                <input type="radio" name="userGender" value="Feminino">
+                <label for="userGender">Feminino</label>
+                <input type="radio" name="userGender" value="Masculino">
+                <label for="userGender">Masculino</label>
+                <input type="radio" name="userGender" value="Prefiro não informar">
+                <label for="userGender">Prefiro não informar</label>
             </fieldset>
-        
-        
-            
+
             <button type="submit">Enviar</button>
 
         </form>
