@@ -16,23 +16,23 @@
             <!-- DADOS PESSOAIS -->
              <fieldset>
                 <legend>Dados Pessoais</legend>
-                <label for="userName">Nome</label>
-                <input type="text" name="userName" required>
+                <label for="name">Nome</label>
+                <input id="name" type="text" name="userName" required>
                 <br>
-                <label for="userAge">Idade</label>
-                <input type="number" name="userAge" min="12" max="100" required>
+                <label for="age">Idade</label>
+                <input id="age" type="number" name="userAge" min="12" max="100" required>
                 <br>
                 <label for="birthDate">Data de Nascimento</label>
-                <input type="date" name="birthDate">
+                <input id="birthDate" type="date" name="userBirthDate">
                 <br>
-                <label for="userEmail">Email</label>
-                <input type="email" name="userEmail" required>
+                <label for="email">Email</label>
+                <input id="email" type="email" name="userEmail" required>
                 <br>
-                <label for="userPhoneNumber">Telefone</label>
-                <input type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="DDD + número sem espaços ou hífen">
+                <label for="phoneNumber">Telefone</label>
+                <input id="phoneNumber" type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="DDD + número sem espaços ou hífen">
                 <br>
-                <label for="userImage">Upload de Imagem</label>
-                <input type="file" accept="image/*" name="userImage">
+                <label for="image">Upload de Imagem</label>
+                <input id="image" type="file" accept="image/*" name="userImage">
                 <br>
             </fieldset>
         
@@ -40,27 +40,28 @@
             <fieldset>
                 <legend>Perfil</legend>
                 <p>Gênero:</p>
-                <input type="radio" name="userGender" value="Feminino">
-                <label for="userGender">Feminino</label>
-                <input type="radio" name="userGender" value="Masculino">
-                <label for="userGender">Masculino</label>
-                <input type="radio" name="userGender" value="Prefiro não informar">
-                <label for="userGender">Prefiro não informar</label>
+                <input id="fem" type="radio" name="userGender" value="Feminino">
+                <label for="fem">Feminino</label>
+
+                <input id="masc" type="radio" name="userGender" value="Masculino">
+                <label for="masc">Masculino</label>
+
+                <input id="noInform" type="radio" name="userGender" value="notInformed">
+                <label for="noInform">Prefiro não informar</label>
                 <br>
 
                 <label for="maritalStatus">Estado Civil:</label>
-                <select name="maritalStatus">
+                <select id="maritalStatus" name="userMaritalStatus">
                     <option value="norInformed">Selecione...</option>
-                    <option value="Solteiro(a)">Solteiro(a)</option>
-                    <option value="Casado(a)">Casado(a)</option>
-                    <option value="Divorciado(a)">Divorciado(a)</option>
-                    <option value="União estável">União estável</option>
-                    <option value="Prefiro não informar">Prefiro não informar</option>
-
+                    <option value="solteiro">Solteiro(a)</option>
+                    <option value="casado">Casado(a)</option>
+                    <option value="divorciado">Divorciado(a)</option>
+                    <option value="uniaoEstavel">União estável</option>
+                    <option value="prefiroNaoInformar">Prefiro não informar</option>
                 </select>
 
-                <label for="userState">Estado:</label>
-                <select name="userState">
+                <label for="state">Estado:</label>
+                <select id="state" name="userState">
                     <option value="norInformed">Selecione...</option>
                     <option value="acre">Acre</option>    
                     <option value="alagoas">Alagoas</option>
@@ -91,8 +92,8 @@
                     <option value="tocantins">Tocantins</option>
                 </select>
 
-                <label for="userCity">Cidade:</label>
-                <input type="text" name="userCity" placeholder="Ex: Rio de Janeiro">
+                <label for="city">Cidade:</label>
+                <input id="city" type="text" name="userCity" placeholder="Ex: Rio de Janeiro">
 
             </fieldset>
 
@@ -100,23 +101,18 @@
             <fieldset>
                 <legend>Hábitos</legend>
                 <p>Redes Socias:</p>
-                <input type="checkbox" name="social" value="instagram">
-                <label for="social">Instagram</label>
+                <input id="instagram" type="checkbox" name="social" value="instagram">
+                <label for="instagram">Instagram</label>
                 <br>
-                <input type="checkbox" name="social" value="facebook">
-                <label for="social">Facebook</label>
+                <input id="facebook" type="checkbox" name="social" value="facebook">
+                <label for="facebook">Facebook</label>
                 <br>
-                <input type="checkbox" name="social" value="linkedin">
-                <label for="social">LinkedIn</label>
+                <input id="linkedin" type="checkbox" name="social" value="linkedin">
+                <label for="linkedin">LinkedIn</label>
                 <br>
-                <input type="checkbox" name="social" value="x">
-                <label for="social">X</label>
+                <input id="x" type="checkbox" name="social" value="x">
+                <label for="x">X</label>
             </fieldset>
-
-
-
-
-
 
             <button type="submit">Enviar</button>
 
