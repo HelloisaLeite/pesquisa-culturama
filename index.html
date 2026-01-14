@@ -152,7 +152,20 @@
                 <label for="ruim">Ruim</label>
                 <br>
                 <label for="comment">Escreva sua opinião:</label>
-                <textarea name="comment" id="userComment" placeholder="Digite aqui sua opinião..."></textarea>
+                <textarea name="userComment" id="comment" placeholder="Digite aqui sua opinião..."></textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>Confirmações</legend>
+
+                <input type="checkbox" name="userLgpd" id="userLgpdTerm" value="accepted" required>
+                <label for="userLgpdTerm">Eu aceito participar da pesquisa</label>
+                <br>
+
+                <input type="checkbox" name="userGetResult" id="getResult" value="accepted">
+                <label for="getResult">Desejo receber o resultado por email</label>
+                <br>
+
             </fieldset>
 
             <button type="submit">Enviar</button>
