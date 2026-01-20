@@ -37,7 +37,8 @@
                     <input id="email" type="email" name="userEmail" required>
                     <br>
                     <label for="phoneNumber">Telefone</label>
-                    <input id="phoneNumber" type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="DDD + número sem espaços ou hífen">
+                    <input id="phoneNumber" type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="DDD + número sem espaços ou hífen" aria-describedby="phoneHelp">
+                    <small id="phoneHelp">Preencha com 11 dígitos no formato: DDD + número sem espaços ou hífen</small>
                     <br>
                     <label for="image">Upload de Imagem</label>
                     <input id="image" type="file" accept="image/*" name="userImage">
