@@ -88,6 +88,20 @@ input:valid, select:valid, textarea:valid{
     border-color: green;
 }
 
+input[type="tel"]{
+    margin-bottom: 0;
+}
+
+input[type="tel"], input[type="file"]{
+    margin-bottom: 0;
+}
+
+small{
+    display: inline-block;
+    margin-bottom: 20px;
+}
+    
+
 button{
     width: 100px;
     height: 30px;
@@ -107,3 +121,4 @@ button[type="reset"]:hover{
     background-color: orangered;
     color: #ffffff;
 }
+
